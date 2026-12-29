@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "videocom-zoom-bridge",
+	"name": "videocom-zoom-bridge",
+	"shortname": "Zoom Bridge",
+	"description": "Controls the bridges of VideoCom Zoom Bridge",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-videocom-zoom-bridge.git",
+	"bugs": "https://github.com/bitfocus/companion-module-videocom-zoom-bridge/issues",
+	"maintainers": [
+		{
+			"name": "Jeffrey Davidsz",
+			"email": "jeffrey.davidsz@vicreo.eu"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "VideoCom",
+	"products": ["Zoom Bridge"],
+	"keywords": ["NDI", "Zoom"]
+}
